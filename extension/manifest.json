@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "RakshaNet Shield",
+  "version": "1.0.0",
+  "description": "AI-powered fraud prevention for Indian users",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab",
+    "downloads",
+    "notifications"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*",
+        "https://mail.google.com/*",
+        "https://web.telegram.org/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RakshaNet Shield"
+  }
+}

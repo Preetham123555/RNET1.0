@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      width: 340px;
+      background: #0a0a0a;
+      color: #f0f0f0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .header {
+      background: #111;
+      padding: 14px 16px;
+      border-bottom: 1px solid #222;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo { font-size: 24px; }
+    .title { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 10px; color: #6b7280; }
+
+    .card {
+      margin: 12px;
+      padding: 14px;
+      background: #111;
+      border-radius: 10px;
+      border: 1px solid #222;
+    }
+
+    .risk-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .DANGEROUS { background:#dc2626; color:white; }
+    .SUSPICIOUS { background:#d97706; color:white; }
+    .SAFE { background:#16a34a; color:white; }
+    .UNKNOWN { background:#374151; color:white; }
+
+    .score { font-size: 11px; color: #9ca3af; margin-bottom: 6px; }
+    .reason { font-size: 12px; color: #d1d5db; margin-bottom: 8px; line-height: 1.5; }
+    .action {
+      font-size: 11px; font-weight: 600;
+      padding: 6px 10px; border-radius: 6px;
+      border-left: 3px solid #ef4444;
+      background: rgba(239,68,68,0.1);
+      color: #fca5a5;
+    }
+
+    .url {
+      font-size: 10px; color: #6b7280;
+      word-break: break-all;
+      margin-bottom: 10px;
+      font-family: monospace;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 30px;
+      color: #6b7280;
+      font-size: 12px;
+    }
+    .empty-icon { font-size: 36px; margin-bottom: 8px; }
+
+    .footer {
+      padding: 10px 12px;
+      font-size: 10px;
+      color: #6b7280;
+      text-align: center;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">🛡️</div>
+    <div>
+      <div class="title">RakshaNet Shield</div>
+      <div class="sub">AI Fraud Prevention</div>
+    </div>
+  </div>
+
+  <div id="content">
+    <div class="empty">
+      <div class="empty-icon">🔍</div>
+      <div>Visit any website to see analysis</div>
+    </div>
+  </div>
+
+  <div class="footer">Powered by Groq AI + VirusTotal</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
